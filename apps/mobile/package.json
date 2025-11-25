@@ -1,0 +1,27 @@
+{
+  "name": "@gametrader/mobile",
+  "version": "0.1.0",
+  "private": true,
+  "main": "index.js",
+  "scripts": {
+    "dev": "expo start",
+    "android": "expo run:android",
+    "ios": "expo run:ios",
+    "lint": "echo 'mobile: no lint configured'",
+    "fmt": "echo 'mobile: no fmt configured'",
+    "test": "echo 'mobile: no tests yet'"
+  },
+  "dependencies": {
+    "@babel/runtime": "^7.24.5",
+    "@types/react": "~18.2.79",
+    "expo": "~51.0.0",
+    "expo-router": "^3.5.24",
+    "metro-runtime": "0.80.12",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "react-native": "0.74.1",
+    "react-native-web": "~0.19.10",
+    "react-native-webview": "^13.8.4",
+    "zustand": "^4.4.6"
+  }
+}
